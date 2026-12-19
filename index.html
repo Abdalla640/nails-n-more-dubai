@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nails n' More Dubai — Nails • Brows • Lashes | Al Barsha</title>
+<meta name="description" content="Nails n' More Dubai, Al Murad Tower, Al Barsha 1. Gel polish, hard gel, Japanese manicure, pedicure, brows & lashes. Open daily 9 AM–9 PM. Book on WhatsApp +971 58 577 0820.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#fbf6f0;--cream:#f6ece2;--blush:#f3d9d7;--rose:#c4747c;--rose-d:#a4545f;--ink:#3d2c2e;--muted:#8a6f72;--gold:#c9a26b;--card:#fffdfb;--line:#ecd9d2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;background:var(--ivory);color:var(--ink);overflow-x:hidden;line-height:1.6}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.12}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:50;background:rgba(251,246,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:11px}
+.logo svg{flex:none}
+.logo .name{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.45rem;font-weight:600;letter-spacing:.02em;line-height:1}
+.logo .sub{font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:var(--rose);margin-top:3px}
+nav.links{display:flex;gap:26px;font-size:.92rem;letter-spacing:.06em}
+nav.links a:hover{color:var(--rose-d)}
+.nav-cta{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--rose);color:#fff;padding:11px 22px;border-radius:999px;font-size:.92rem;letter-spacing:.05em;border:1px solid var(--rose);cursor:pointer;transition:.25s;font-family:inherit}
+.btn:hover{background:var(--rose-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--rose-d)}
+.btn.ghost:hover{background:var(--blush)}
+.lang{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;font-family:inherit;color:var(--ink)}
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:64px 0 70px;background:radial-gradient(720px 420px at 88% 8%,var(--blush),transparent 65%),radial-gradient(560px 380px at 4% 92%,#f7e3d3,transparent 60%),var(--ivory)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.72rem;color:var(--rose);margin-bottom:18px}
+.hero h1{font-size:clamp(2.7rem,6vw,4.4rem)}
+.hero h1 em{color:var(--rose);font-style:italic}
+.hero p.lead{margin:20px 0 8px;font-size:1.12rem;color:#5c464a;max-width:34rem;font-weight:300}
+.stars{color:var(--gold);letter-spacing:.18em}
+.rating-line{display:flex;align-items:center;gap:10px;margin:14px 0 26px;font-size:.95rem;color:var(--muted);flex-wrap:wrap}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
+.hero-meta div b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.5rem;color:var(--rose-d)}
+.hero-meta div span{font-size:.8rem;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.arch{position:relative}
+.arch .frame{border-radius:999px 999px 26px 26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px -28px rgba(164,84,95,.45);aspect-ratio:4/5;background:linear-gradient(160deg,var(--blush),#e9b8b4)}
+.arch .frame img{width:100%;height:100%;object-fit:cover}
+.arch::before{content:"";position:absolute;inset:-16px;border:1px solid var(--gold);border-radius:999px 999px 34px 34px;opacity:.55;pointer-events:none}
+.badge{position:absolute;bottom:26px;inset-inline-start:-14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 18px;box-shadow:0 16px 34px -18px rgba(61,44,46,.4);font-size:.88rem}
+.badge b{color:var(--rose-d)}
+/* SECTIONS */
+section{padding:78px 0}
+.sec-head{max-width:640px;margin-bottom:42px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head h2{font-size:clamp(2rem,4.4vw,2.9rem)}
+.sec-head h2 em{color:var(--rose);font-style:italic}
+.sec-head p{color:var(--muted);margin-top:12px;font-weight:300}
+.alt{background:linear-gradient(180deg,var(--cream),var(--ivory))}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;transition:.3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 44px -26px rgba(164,84,95,.5);border-color:#e3c2bb}
+.card .ico{width:46px;height:46px;border-radius:50%;background:var(--blush);display:grid;place-items:center;margin-bottom:16px}
+.card h3{font-size:1.45rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.96rem;font-weight:300}
+.card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);font-size:.9rem}
+.card .foot .dur{color:var(--rose-d);letter-spacing:.05em}
+.card .foot a{color:var(--rose-d);font-weight:500}
+.note{margin-top:26px;background:#fff8f2;border:1px dashed var(--gold);border-radius:16px;padding:16px 20px;font-size:.94rem;color:#6d5340}
+/* GALLERY */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal figure{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:3/4;background:linear-gradient(155deg,var(--blush),#e5acae)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;bottom:0;left:0;right:0;padding:26px 16px 13px;color:#fff;font-size:.85rem;letter-spacing:.04em;background:linear-gradient(transparent,rgba(61,32,36,.62))}
+.gal .tile{display:grid;place-items:center;text-align:center;padding:24px;color:var(--rose-d)}
+.gal .tile .serif{font-size:1.5rem;line-height:1.25}
+.gal .tile span{font-size:.85rem;color:var(--muted);display:block;margin-top:8px}
+/* REVIEWS */
+.rev .card{display:flex;flex-direction:column}
+.rev blockquote{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.28rem;line-height:1.4;flex:1}
+.rev .who{margin-top:18px;font-size:.9rem;color:var(--muted)}
+.rev .who b{color:var(--ink);display:block;font-size:.98rem}
+/* LOCATION */
+.loc-grid>*{min-width:0}.hero-grid>*{min-width:0}.book>*{min-width:0}.loc-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:34px;align-items:stretch}
+.loc-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px}
+.loc-card h3{font-size:1.6rem;margin-bottom:14px}
+.loc-row{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:.98rem}
+.loc-row:last-of-type{border-bottom:none}
+.loc-row b{min-width:92px;color:var(--rose-d);font-weight:500;letter-spacing:.04em}
+.map{border-radius:24px;overflow:hidden;border:1px solid var(--line);min-height:360px;background:var(--cream)}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+/* BOOKING */
+.book{background:linear-gradient(150deg,#4a3034,#6d3f46);color:#f9ece7;border-radius:34px;padding:52px;display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.book h2{font-size:clamp(2rem,4vw,2.8rem);color:#fff}
+.book h2 em{color:var(--blush);font-style:italic}
+.book p{color:#e8cfc9;font-weight:300;margin-top:14px}
+.book ul{list-style:none;margin-top:22px;display:grid;gap:10px;font-size:.96rem}
+.book li::before{content:"✦ ";color:var(--gold)}
+form{display:grid;gap:14px}
+label{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#e8cfc9}
+input,select{width:100%;margin-top:6px;padding:14px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-family:inherit;font-size:1rem}
+select option{color:var(--ink)}
+input[type=date],input[type=time]{color-scheme:dark}
+form .btn{justify-content:center;padding:15px;font-size:1rem;background:#25d366;border-color:#25d366;color:#08331a;font-weight:600}
+form .btn:hover{background:#1eb856}
+footer{padding:44px 0 90px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.wa-float{position:fixed;bottom:20px;inset-inline-end:20px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:.25s}
+.wa-float:hover{transform:scale(1.08)}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+[dir=rtl] body{font-family:'Jost',system-ui,sans-serif}
+@media(max-width:900px){
+ nav.links{display:none}
+ .hero-grid,.loc-grid,.book{grid-template-columns:1fr}
+ .grid3{grid-template-columns:1fr 1fr}
+ .gal{grid-template-columns:1fr 1fr}
+ .book{padding:34px 24px}
+ .badge{inset-inline-start:8px}
+ section{padding:56px 0}
+}
+@media(max-width:560px){.grid3{grid-template-columns:1fr}.hero{padding-top:40px}.logo .name{font-size:1.15rem;white-space:nowrap}.logo .sub{letter-spacing:.18em;white-space:nowrap}.nav .btn{padding:9px 14px;white-space:nowrap;font-size:.85rem}.lang{padding:7px 10px;white-space:nowrap}.arch{margin:0 14px}.eyebrow{letter-spacing:.22em}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#top" aria-label="Nails n' More Dubai">
+   <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22.5" fill="none" stroke="#c9a26b"/><path d="M15 34V15l18 19V15" fill="none" stroke="#a4545f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M33 9c2.6 1.8 3.4 4.6 2.4 7.4C32.8 15 30.6 13 30.4 10.2 31.3 9.3 32.1 9 33 9z" fill="#c4747c"/></svg>
+   <span><span class="name">Nails n' More</span><span class="sub" style="display:block">Dubai · Al Barsha</span></span>
+  </a>
+  <nav class="links">
+   <a href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+   <a href="#gallery" data-en="Gallery" data-ar="المعرض">Gallery</a>
+   <a href="#reviews" data-en="Reviews" data-ar="آراء العميلات">Reviews</a>
+   <a href="#location" data-en="Location" data-ar="الموقع">Location</a>
+  </nav>
+  <div class="nav-cta">
+   <button class="lang" id="langBtn" type="button">العربية</button>
+   <a class="btn" href="#booking" data-en="Book now" data-ar="احجزي الآن">Book now</a>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <p class="eyebrow" data-en="Nails • Brows • Lashes — Al Barsha 1" data-ar="أظافر • حواجب • رموش — البرشاء ١">Nails • Brows • Lashes — Al Barsha 1</p>
+   <h1><span data-en="Precision nails," data-ar="أظافر متقنة،">Precision nails,</span><br><em data-en="quietly luxurious." data-ar="بفخامة هادئة.">quietly luxurious.</em></h1>
+   <p class="lead" data-en="At Nails n' More, nails are the specialty — over 10 years of professional nail care, technicians with a minimum of 4 years of experience, and a focus on precision, quality and long-lasting results." data-ar="في Nails n' More الأظافر هي التخصص — أكثر من ١٠ سنوات من العناية الاحترافية، وفنيات بخبرة لا تقل عن ٤ سنوات، وتركيز على الدقة والجودة ونتائج تدوم.">At Nails n' More, nails are the specialty — over 10 years of professional nail care, technicians with a minimum of 4 years of experience, and a focus on precision, quality and long-lasting results.</p>
+   <div class="rating-line"><span class="stars">★★★★★</span><span data-en="5.0 on Google · 225+ reviews" data-ar="٥٫٠ على Google · أكثر من ٢٢٥ تقييمًا">5.0 on Google · 225+ reviews</span><span>·</span><span data-en="Open daily 9 AM – 9 PM" data-ar="مفتوح يوميًا ٩ صباحًا – ٩ مساءً">Open daily 9 AM – 9 PM</span></div>
+   <div class="hero-cta">
+    <a class="btn" href="#booking" data-en="Book your appointment" data-ar="احجزي موعدك">Book your appointment</a>
+    <a class="btn ghost" href="https://www.instagram.com/nails_more_dubai" target="_blank" rel="noopener">@nails_more_dubai</a>
+   </div>
+   <div class="hero-meta">
+    <div><b>10+</b><span data-en="Years of expertise" data-ar="سنوات خبرة">Years of expertise</span></div>
+    <div><b>37K</b><span data-en="Instagram followers" data-ar="متابِعة على إنستغرام">Instagram followers</span></div>
+    <div><b>5.0 ★</b><span data-en="Google rating" data-ar="تقييم Google">Google rating</span></div>
+   </div>
+  </div>
+  <div class="arch">
+   <div class="frame"><img referrerpolicy="no-referrer" onerror="this.style.display='none'" src="https://www.harpersbazaararabia.com/wp-content/uploads/2025/12/SnapInsta.to_606049458_18342365299238235_8867722377740533906_n-1-769x1024.jpg" alt="" loading="eager"></div>
+   <div class="badge"><b>Al Murad Tower</b> · <span data-en="Shop G02, Al Barsha 1" data-ar="محل G02، البرشاء ١">Shop G02, Al Barsha 1</span></div>
+  </div>
+ </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <p class="eyebrow" data-en="The menu" data-ar="قائمة الخدمات">The menu</p>
+   <h2><span data-en="Services &amp;" data-ar="الخدمات">Services &amp;</span> <em data-en="rituals" data-ar="والطقوس">rituals</em></h2>
+   <p data-en="Published service list with durations as listed on ClassPass. Prices are confirmed on WhatsApp before your visit — no surprises." data-ar="قائمة الخدمات المنشورة مع المدد كما هي على ClassPass. تُؤكَّد الأسعار عبر واتساب قبل زيارتك — دون مفاجآت.">Published service list with durations as listed on ClassPass. Prices are confirmed on WhatsApp before your visit — no surprises.</p>
+  </div>
+  <div class="grid3" id="serviceGrid"></div>
+  <div class="note reveal" data-en="Brows &amp; lashes are also part of the salon's menu (@nails_more_dubai — “Nails • Brows • Lashes”). Ask on WhatsApp for the current brows &amp; lashes list and prices." data-ar="الحواجب والرموش أيضًا ضمن خدمات الصالون. اسألي عبر واتساب عن القائمة الحالية والأسعار.">Brows &amp; lashes are also part of the salon's menu (@nails_more_dubai — “Nails • Brows • Lashes”). Ask on WhatsApp for the current brows &amp; lashes list and prices.</div>
+ </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="alt">
+ <div class="wrap">
+  <div class="sec-head center reveal">
+   <p class="eyebrow" data-en="Real work" data-ar="أعمال حقيقية">Real work</p>
+   <h2><span data-en="From the" data-ar="من">From the</span> <em data-en="salon floor" data-ar="الصالون">salon floor</em></h2>
+   <p data-en="Photography credited to @nails_more_dubai. Follow the salon on Instagram for the latest sets, colours and nail art." data-ar="صور منسوبة إلى @nails_more_dubai. تابعي الصالون على إنستغرام لأحدث التصاميم والألوان.">Photography credited to @nails_more_dubai. Follow the salon on Instagram for the latest sets, colours and nail art.</p>
+  </div>
+  <div class="gal reveal">
+   <figure><img referrerpolicy="no-referrer" onerror="this.style.display='none'" src="https://www.harpersbazaararabia.com/wp-content/uploads/2025/12/SnapInsta.to_606049458_18342365299238235_8867722377740533906_n-1-769x1024.jpg" alt="" loading="lazy"><figcaption>@nails_more_dubai</figcaption></figure>
+   <figure><img referrerpolicy="no-referrer" onerror="this.style.display='none'" src="https://www.harpersbazaararabia.com/wp-content/uploads/2025/12/SnapInsta.to_607411003_18342536479238235_8998830886784081272_n-768x1024.jpg" alt="" loading="lazy"><figcaption>@nails_more_dubai</figcaption></figure>
+   <a class="tile" href="https://www.instagram.com/nails_more_dubai" target="_blank" rel="noopener" style="border-radius:20px;background:linear-gradient(155deg,#f7e6da,#f3d9d7)"><span><span class="serif" data-en="French, gel-X &amp; nail art" data-ar="فرنش وجيل-إكس وفن أظافر">French, gel-X &amp; nail art</span><span data-en="See the latest on Instagram →" data-ar="شاهدي الأحدث على إنستغرام ←">See the latest on Instagram →</span></span></a>
+   <a class="tile" href="#booking" style="border-radius:20px;background:linear-gradient(155deg,#eec9c6,#dfa7ab)"><span><span class="serif" data-en="Your set, your shade" data-ar="تصميمك، لونك">Your set, your shade</span><span data-en="Book on WhatsApp →" data-ar="احجزي عبر واتساب ←">Book on WhatsApp →</span></span></a>
+  </div>
+ </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="rev">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <p class="eyebrow" data-en="Client love" data-ar="حب العميلات">Client love</p>
+   <h2><span data-en="Rated 5.0," data-ar="تقييم ٥٫٠،">Rated 5.0,</span> <em data-en="again &amp; again" data-ar="مرة بعد مرة">again &amp; again</em></h2>
+   <p data-en="Real published reviews from ClassPass (4.9 from 9 ratings), shown with each client's name." data-ar="تقييمات حقيقية منشورة على ClassPass (٤٫٩ من ٩ تقييمات)، مع اسم كل عميلة.">Real published reviews from ClassPass (4.9 from 9 ratings), shown with each client's name.</p>
+  </div>
+  <div class="grid3">
+   <div class="card reveal"><div class="stars">★★★★★</div><blockquote>“Amazing experience! Highest quality of gel polish mani I've had in Dubai. Lovely atmosphere in the salon, super skilled nail practitioner and attention to details…”</blockquote><div class="who"><b>Natalia</b>Manicure Gel Polish Set · ClassPass</div></div>
+   <div class="card reveal"><div class="stars">★★★★★</div><blockquote>“Best salon with top skilled technicians! Quality of manicure and pedicure is next level! Sincerely recommend!”</blockquote><div class="who"><b>Nataliia</b>Manicure Gel Polish Set · ClassPass</div></div>
+   <div class="card reveal"><div class="stars">★★★★★</div><blockquote>“Clean salon with very comfortable pedicure reclinable armchairs. I will definitely come back.”</blockquote><div class="who"><b>Anca</b>Pedicure Gel Polish Set · ClassPass</div></div>
+   <div class="card reveal"><div class="stars">★★★★★</div><blockquote>“Favorite nail salon in Dubai. Super clean, all the girls are lovely!”</blockquote><div class="who"><b>Natalia</b>Manicure Polish Set · ClassPass</div></div>
+   <div class="card reveal"><div class="stars">★★★★★</div><blockquote>“Won't trust anyone else with my nails! Best in town!”</blockquote><div class="who"><b>Natalia</b>Manicure – Cleaning · ClassPass</div></div>
+   <div class="card reveal"><div class="stars">★★★★★</div><blockquote>“Very clean salon, friendly and professional staff, and great attention to detail.”</blockquote><div class="who"><b>Ruslana</b>Manicure – Cleaning · ClassPass</div></div>
+  </div>
+ </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location" class="alt">
+ <div class="wrap">
+  <div class="sec-head reveal">
+   <p class="eyebrow" data-en="Find us" data-ar="زورينا">Find us</p>
+   <h2><span data-en="In the heart of" data-ar="في قلب">In the heart of</span> <em>Al Barsha 1</em></h2>
+  </div>
+  <div class="loc-grid">
+   <div class="loc-card reveal">
+    <h3>Nails And More Ladies Salon</h3>
+    <div class="loc-row"><b data-en="Address" data-ar="العنوان">Address</b><span>Al Murad Tower, Shop G02, 1 Al Barsha Rd, Al Barsha First, Dubai, UAE</span></div>
+    <div class="loc-row"><b data-en="Hours" data-ar="المواعيد">Hours</b><span data-en="Monday – Sunday · 9:00 AM – 9:00 PM" data-ar="الاثنين – الأحد · ٩ صباحًا – ٩ مساءً">Monday – Sunday · 9:00 AM – 9:00 PM</span></div>
+    <div class="loc-row"><b>WhatsApp</b><span><a href="https://wa.me/971585770820" target="_blank" rel="noopener">+971 58 577 0820</a></span></div>
+    <div class="loc-row"><b>Instagram</b><span><a href="https://www.instagram.com/nails_more_dubai" target="_blank" rel="noopener">@nails_more_dubai</a></span></div>
+    <div class="loc-row"><b>Email</b><span><a href="mailto:nailsmoredubai@gmail.com">nailsmoredubai@gmail.com</a></span></div>
+    <p style="margin-top:20px"><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Nails+And+More+Ladies+Salon+Al+Murad+Tower+Al+Barsha+Dubai" target="_blank" rel="noopener" data-en="Get directions →" data-ar="الاتجاهات ←">Get directions →</a></p>
+   </div>
+   <div class="map reveal"><iframe title="Map — Nails n' More, Al Murad Tower, Al Barsha 1, Dubai" loading="lazy" src="https://www.google.com/maps?q=25.113558,55.201326&z=16&output=embed"></iframe></div>
+  </div>
+ </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+ <div class="wrap">
+  <div class="book reveal">
+   <div>
+    <p class="eyebrow" style="color:var(--blush)" data-en="Reserve" data-ar="الحجز">Reserve</p>
+    <h2><span data-en="Book in" data-ar="احجزي في">Book in</span> <em data-en="one message" data-ar="رسالة واحدة">one message</em></h2>
+    <p data-en="Choose your service, date and time — we'll open WhatsApp with everything filled in. The salon confirms your slot and price there." data-ar="اختاري الخدمة والتاريخ والوقت — سنفتح واتساب بكل التفاصيل جاهزة، ويؤكد الصالون موعدك والسعر هناك.">Choose your service, date and time — we'll open WhatsApp with everything filled in. The salon confirms your slot and price there.</p>
+    <ul>
+     <li data-en="Open daily 9 AM – 9 PM" data-ar="مفتوح يوميًا ٩ صباحًا – ٩ مساءً">Open daily 9 AM – 9 PM</li>
+     <li data-en="Al Murad Tower, Shop G02, Al Barsha 1" data-ar="برج المراد، محل G02، البرشاء ١">Al Murad Tower, Shop G02, Al Barsha 1</li>
+     <li data-en="Price confirmed on WhatsApp before your visit" data-ar="يُؤكَّد السعر عبر واتساب قبل زيارتك">Price confirmed on WhatsApp before your visit</li>
+    </ul>
+   </div>
+   <form id="bookForm">
+    <div><label for="svc" data-en="Service" data-ar="الخدمة">Service</label><select id="svc" required></select></div>
+    <div><label for="name" data-en="Your name" data-ar="اسمك">Your name</label><input id="name" type="text" autocomplete="name" placeholder="e.g. Sara"></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+     <div><label for="date" data-en="Date" data-ar="التاريخ">Date</label><input id="date" type="date" required></div>
+     <div><label for="time" data-en="Time" data-ar="الوقت">Time</label><input id="time" type="time" min="09:00" max="20:30" required></div>
+    </div>
+    <button class="btn" type="submit">
+     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a11.6 11.6 0 0 0 4.5 4c1.7.8 2.4.9 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+     <span data-en="Confirm on WhatsApp" data-ar="تأكيد عبر واتساب">Confirm on WhatsApp</span>
+    </button>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap foot-grid">
+  <div><b class="serif" style="font-size:1.25rem;color:var(--ink)">Nails n' More Dubai</b><br><span data-en="Al Murad Tower, Shop G02, 1 Al Barsha Rd, Al Barsha First, Dubai" data-ar="برج المراد، محل G02، طريق البرشاء ١، البرشاء الأولى، دبي">Al Murad Tower, Shop G02, 1 Al Barsha Rd, Al Barsha First, Dubai</span></div>
+  <div><a href="https://wa.me/971585770820" target="_blank" rel="noopener">WhatsApp +971 58 577 0820</a><br><a href="https://www.instagram.com/nails_more_dubai" target="_blank" rel="noopener">Instagram @nails_more_dubai</a></div>
+  <div data-en="Open daily 9 AM – 9 PM" data-ar="مفتوح يوميًا ٩ صباحًا – ٩ مساءً">Open daily 9 AM – 9 PM</div>
+ </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/971585770820?text=Hello%20Nails%20n'%20More%20Dubai!%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+ <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a11.6 11.6 0 0 0 4.5 4c1.7.8 2.4.9 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+</a>
+
+<script>
+const SERVICES=[
+ {en:"Manicure Gel Polish Set",ar:"مانيكير جل بوليش",dur:"120 min",descEn:"Precision gel-polish manicure — the set clients call the highest quality they've had in Dubai.",descAr:"مانيكير جل بوليش بدقة عالية — تصفه العميلات بأنه الأعلى جودة في دبي."},
+ {en:"Manicure Hard Gel Set",ar:"مانيكير هارد جل",dur:"120 min",descEn:"Hard-gel strength and structure for a long-lasting, elegant finish.",descAr:"قوة وبنية الهارد جل للمسة أنيقة تدوم طويلًا."},
+ {en:"Pedicure Gel Polish Set",ar:"باديكير جل بوليش",dur:"120 min",descEn:"Gel-polish pedicure in comfortable reclinable armchairs.",descAr:"باديكير جل بوليش في كراسي مريحة قابلة للإمالة."},
+ {en:"Pedicure — Cleaning",ar:"باديكير — تنظيف",dur:"60 min",descEn:"Careful cleaning and cuticle care for healthy, polished feet.",descAr:"تنظيف دقيق وعناية بالجلد المحيط لأقدام صحية وأنيقة."},
+ {en:"Pedicure Polish Set",ar:"باديكير بوليش",dur:"90 min",descEn:"Classic polish pedicure with meticulous attention to detail.",descAr:"باديكير بوليش كلاسيكي بعناية فائقة بالتفاصيل."},
+ {en:"Japanese Manicure Set",ar:"مانيكير ياباني",dur:"90 min",descEn:"The natural, healthy-looking manicure — clean shaping and perfectly groomed cuticles.",descAr:"مانيكير طبيعي صحي المظهر — تشكيل نظيف وعناية مثالية بالجلد المحيط."},
+ {en:"Manicure — Cleaning",ar:"مانيكير — تنظيف",dur:"60 min",descEn:"Gentle, precise cleaning — reviewers note no cuticle bleeding, ever.",descAr:"تنظيف لطيف ودقيق — تشيد العميلات بعدم حدوث أي جرح للجلد المحيط."},
+ {en:"Manicure Polish Set",ar:"مانيكير بوليش",dur:"90 min",descEn:"Classic polish manicure in a super-clean, welcoming salon.",descAr:"مانيكير بوليش كلاسيكي في صالون نظيف جدًا ومرحّب."},
+ {en:"Brows & Lashes",ar:"حواجب ورموش",dur:"Ask us",descEn:"Part of the salon's menu — message us for the current list and prices.",descAr:"ضمن خدمات الصالون — راسلينا للقائمة الحالية والأسعار."}
+];
+let lang='en';
+const grid=document.getElementById('serviceGrid'),sel=document.getElementById('svc');
+function renderServices(){
+ grid.innerHTML=SERVICES.map(s=>`<div class="card reveal in"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a4545f" stroke-width="1.7"><path d="M12 3c2.5 3.2 4 6.2 4 9a4 4 0 1 1-8 0c0-2.8 1.5-5.8 4-9z"/></svg></div><h3>${lang==='ar'?s.ar:s.en}</h3><p>${lang==='ar'?s.descAr:s.descEn}</p><div class="foot"><span class="dur">${s.dur}</span><a href="#booking" data-svc="${s.en}">${lang==='ar'?'احجزي ←':'Book →'}</a></div></div>`).join('');
+ sel.innerHTML=SERVICES.map(s=>`<option value="${s.en}">${lang==='ar'?s.ar:s.en} · ${s.dur}</option>`).join('');
+ grid.querySelectorAll('[data-svc]').forEach(a=>a.addEventListener('click',()=>{sel.value=a.dataset.svc;}));
+}
+renderServices();
+document.getElementById('date').min=new Date().toISOString().split('T')[0];
+document.getElementById('bookForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const svc=sel.value,name=document.getElementById('name').value.trim(),
+       date=document.getElementById('date').value,time=document.getElementById('time').value;
+ const nice=date?new Date(date+'T00:00').toLocaleDateString(lang==='ar'?'ar-AE':'en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'}):'';
+ const msg=lang==='ar'
+  ?`مرحبًا Nails n' More Dubai! أرغب بحجز: ${svc} بتاريخ ${nice} الساعة ${time}.${name?' الاسم: '+name+'.':''} يرجى تأكيد الموعد والسعر. شكرًا!`
+  :`Hello Nails n' More Dubai! I would like to book: ${svc} on ${nice} at ${time}.${name?' Name: '+name+'.':''} Please confirm availability and price. Thank you!`;
+ window.open('https://wa.me/971585770820?text='+encodeURIComponent(msg),'_blank');
+});
+document.getElementById('langBtn').addEventListener('click',function(){
+ lang=lang==='en'?'ar':'en';
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ this.textContent=lang==='ar'?'English':'العربية';
+ document.querySelectorAll('[data-en]').forEach(el=>{el.innerHTML=lang==='ar'?el.dataset.ar:el.dataset.en;});
+ renderServices();
+});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
